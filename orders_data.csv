@@ -1,0 +1,201 @@
+Order_ID,Date,Channel,Product,Category,Units_Sold,Revenue,Discount,Coupon_Code,Customer_ID,Region,Device
+O1000,2024-07-01,Amazon,Satin Sunscreen,Serum,1,2097,0,TRIAL10,C15,Delhi,Desktop
+O1001,2024-07-02,Nykaa,Plumped Serum,Toner,2,1346,200,FESTIVE,C51,Bangalore,Mobile
+O1002,2024-07-03,Website,Satin Sunscreen,Kit,4,931,100,TRIAL10,C61,Pune,Desktop
+O1003,2024-07-04,Website,Glow Toner,Sunscreen,4,1791,0,NEW20,C63,Pune,Desktop
+O1004,2024-07-05,Amazon,Daily Glow Kit,Kit,2,1487,200,NONE,C42,Mumbai,Mobile
+O1005,2024-07-06,Amazon,Hydra Boost,Serum,3,1863,0,NONE,C77,Mumbai,Mobile
+O1006,2024-07-07,Website,Daily Glow Kit,Toner,3,2383,200,NEW20,C29,Hyderabad,Mobile
+O1007,2024-07-08,Nykaa,Plumped Serum,Toner,2,857,100,TRIAL10,C4,Mumbai,Desktop
+O1008,2024-07-09,Nykaa,Plumped Serum,Sunscreen,3,2003,200,NONE,C73,Mumbai,Mobile
+O1009,2024-07-10,Nykaa,Plumped Serum,Moisturizer,4,2316,300,NONE,C36,Pune,Desktop
+O1010,2024-07-11,Website,Plumped Serum,Toner,2,742,300,FESTIVE,C10,Delhi,Mobile
+O1011,2024-07-12,Nykaa,Satin Sunscreen,Serum,3,2100,0,TRIAL10,C32,Bangalore,Mobile
+O1012,2024-07-13,Nykaa,Glow Toner,Kit,4,2426,300,FESTIVE,C28,Chennai,Mobile
+O1013,2024-07-14,Website,Plumped Serum,Moisturizer,3,957,200,FESTIVE,C8,Pune,Mobile
+O1014,2024-07-15,Nykaa,Plumped Serum,Toner,4,1769,300,NONE,C30,Chennai,Mobile
+O1015,2024-07-16,Website,Plumped Serum,Kit,2,2084,200,NONE,C48,Bangalore,Mobile
+O1016,2024-07-17,Amazon,Glow Toner,Toner,4,750,100,NEW20,C3,Mumbai,Mobile
+O1017,2024-07-18,Nykaa,Glow Toner,Moisturizer,1,1451,0,FESTIVE,C33,Pune,Mobile
+O1018,2024-07-19,Nykaa,Daily Glow Kit,Kit,4,993,100,NONE,C12,Delhi,Mobile
+O1019,2024-07-20,Website,Daily Glow Kit,Moisturizer,2,2322,100,FESTIVE,C26,Bangalore,Mobile
+O1020,2024-07-21,Website,Plumped Serum,Toner,1,1289,100,TRIAL10,C2,Delhi,Desktop
+O1021,2024-07-22,Nykaa,Daily Glow Kit,Toner,2,1696,0,NEW20,C27,Hyderabad,Mobile
+O1022,2024-07-23,Amazon,Hydra Boost,Moisturizer,3,2459,100,NONE,C78,Hyderabad,Desktop
+O1023,2024-07-24,Website,Plumped Serum,Sunscreen,2,1327,100,NONE,C23,Hyderabad,Mobile
+O1024,2024-07-25,Website,Hydra Boost,Toner,3,2150,0,TRIAL10,C9,Chennai,Desktop
+O1025,2024-07-26,Website,Satin Sunscreen,Toner,2,1629,0,NEW20,C2,Delhi,Desktop
+O1026,2024-07-27,Nykaa,Daily Glow Kit,Serum,2,1110,100,FESTIVE,C52,Bangalore,Desktop
+O1027,2024-07-28,Nykaa,Plumped Serum,Sunscreen,1,2442,200,FESTIVE,C32,Pune,Mobile
+O1028,2024-07-29,Website,Hydra Boost,Kit,4,1734,200,NEW20,C34,Pune,Mobile
+O1029,2024-07-30,Website,Satin Sunscreen,Toner,4,1545,200,TRIAL10,C30,Chennai,Mobile
+O1030,2024-07-31,Website,Satin Sunscreen,Serum,3,773,100,NEW20,C1,Hyderabad,Mobile
+O1031,2024-08-01,Website,Plumped Serum,Serum,2,837,300,TRIAL10,C2,Chennai,Desktop
+O1032,2024-08-02,Nykaa,Plumped Serum,Serum,1,1414,0,FESTIVE,C57,Pune,Mobile
+O1033,2024-08-03,Amazon,Plumped Serum,Moisturizer,4,1178,100,NONE,C61,Delhi,Desktop
+O1034,2024-08-04,Nykaa,Hydra Boost,Serum,4,2440,0,FESTIVE,C64,Bangalore,Mobile
+O1035,2024-08-05,Amazon,Daily Glow Kit,Sunscreen,1,779,100,TRIAL10,C52,Bangalore,Desktop
+O1036,2024-08-06,Amazon,Plumped Serum,Kit,1,1548,200,TRIAL10,C35,Delhi,Mobile
+O1037,2024-08-07,Nykaa,Daily Glow Kit,Kit,1,1774,300,NEW20,C64,Mumbai,Desktop
+O1038,2024-08-08,Amazon,Satin Sunscreen,Serum,2,944,200,NONE,C12,Bangalore,Desktop
+O1039,2024-08-09,Nykaa,Satin Sunscreen,Serum,1,1431,0,FESTIVE,C38,Hyderabad,Mobile
+O1040,2024-08-10,Amazon,Plumped Serum,Moisturizer,4,745,0,TRIAL10,C15,Hyderabad,Mobile
+O1041,2024-08-11,Nykaa,Glow Toner,Sunscreen,3,2117,100,FESTIVE,C42,Mumbai,Desktop
+O1042,2024-08-12,Amazon,Daily Glow Kit,Serum,2,2176,100,TRIAL10,C49,Chennai,Desktop
+O1043,2024-08-13,Nykaa,Glow Toner,Sunscreen,2,1691,0,NEW20,C7,Mumbai,Mobile
+O1044,2024-08-14,Nykaa,Hydra Boost,Kit,3,1534,0,NEW20,C19,Hyderabad,Mobile
+O1045,2024-08-15,Website,Glow Toner,Serum,2,1345,100,TRIAL10,C8,Chennai,Desktop
+O1046,2024-08-16,Nykaa,Plumped Serum,Toner,4,1421,300,TRIAL10,C70,Mumbai,Mobile
+O1047,2024-08-17,Website,Plumped Serum,Toner,2,1957,100,TRIAL10,C68,Chennai,Mobile
+O1048,2024-08-18,Amazon,Hydra Boost,Kit,4,1064,200,NEW20,C11,Pune,Mobile
+O1049,2024-08-19,Nykaa,Daily Glow Kit,Moisturizer,1,1707,300,FESTIVE,C76,Mumbai,Mobile
+O1050,2024-08-20,Website,Glow Toner,Serum,4,2334,0,TRIAL10,C35,Mumbai,Mobile
+O1051,2024-08-21,Website,Glow Toner,Moisturizer,3,2447,300,NEW20,C6,Hyderabad,Desktop
+O1052,2024-08-22,Nykaa,Daily Glow Kit,Moisturizer,4,931,0,NEW20,C48,Pune,Mobile
+O1053,2024-08-23,Nykaa,Daily Glow Kit,Toner,4,1061,300,TRIAL10,C49,Mumbai,Desktop
+O1054,2024-08-24,Amazon,Glow Toner,Toner,1,1010,200,NONE,C11,Hyderabad,Desktop
+O1055,2024-08-25,Amazon,Satin Sunscreen,Kit,1,747,0,NEW20,C47,Hyderabad,Mobile
+O1056,2024-08-26,Website,Plumped Serum,Toner,4,2248,0,FESTIVE,C4,Pune,Desktop
+O1057,2024-08-27,Nykaa,Daily Glow Kit,Toner,4,970,300,FESTIVE,C76,Pune,Desktop
+O1058,2024-08-28,Website,Glow Toner,Sunscreen,2,1389,200,NONE,C2,Hyderabad,Mobile
+O1059,2024-08-29,Nykaa,Daily Glow Kit,Sunscreen,1,1115,100,NONE,C74,Delhi,Desktop
+O1060,2024-08-30,Website,Hydra Boost,Serum,4,719,100,TRIAL10,C36,Bangalore,Mobile
+O1061,2024-08-31,Nykaa,Plumped Serum,Sunscreen,1,1413,300,NONE,C73,Chennai,Mobile
+O1062,2024-09-01,Nykaa,Satin Sunscreen,Serum,3,1959,100,NONE,C61,Delhi,Mobile
+O1063,2024-09-02,Website,Daily Glow Kit,Serum,1,738,200,NONE,C42,Pune,Mobile
+O1064,2024-09-03,Amazon,Satin Sunscreen,Serum,4,1592,200,FESTIVE,C30,Hyderabad,Mobile
+O1065,2024-09-04,Amazon,Plumped Serum,Sunscreen,4,1675,0,NEW20,C76,Pune,Mobile
+O1066,2024-09-05,Amazon,Satin Sunscreen,Toner,2,888,100,NONE,C52,Bangalore,Desktop
+O1067,2024-09-06,Website,Glow Toner,Moisturizer,3,939,200,FESTIVE,C45,Chennai,Desktop
+O1068,2024-09-07,Amazon,Glow Toner,Serum,4,1151,200,FESTIVE,C59,Bangalore,Desktop
+O1069,2024-09-08,Website,Hydra Boost,Sunscreen,3,1022,0,FESTIVE,C9,Chennai,Desktop
+O1070,2024-09-09,Nykaa,Hydra Boost,Serum,4,911,100,NEW20,C65,Bangalore,Desktop
+O1071,2024-09-10,Amazon,Satin Sunscreen,Toner,3,720,100,TRIAL10,C32,Hyderabad,Desktop
+O1072,2024-09-11,Website,Hydra Boost,Kit,4,2022,0,NONE,C69,Mumbai,Desktop
+O1073,2024-09-12,Nykaa,Glow Toner,Kit,4,1419,200,NEW20,C60,Hyderabad,Desktop
+O1074,2024-09-13,Nykaa,Plumped Serum,Moisturizer,3,2305,200,FESTIVE,C45,Hyderabad,Mobile
+O1075,2024-09-14,Website,Plumped Serum,Toner,4,1671,300,FESTIVE,C28,Chennai,Desktop
+O1076,2024-09-15,Amazon,Glow Toner,Toner,3,1889,100,FESTIVE,C19,Mumbai,Mobile
+O1077,2024-09-16,Amazon,Glow Toner,Sunscreen,1,865,100,NONE,C4,Delhi,Desktop
+O1078,2024-09-17,Amazon,Hydra Boost,Moisturizer,2,2047,0,TRIAL10,C27,Hyderabad,Desktop
+O1079,2024-09-18,Amazon,Plumped Serum,Kit,1,1716,100,FESTIVE,C27,Pune,Mobile
+O1080,2024-09-19,Website,Glow Toner,Toner,4,1334,0,FESTIVE,C47,Delhi,Desktop
+O1081,2024-09-20,Nykaa,Satin Sunscreen,Toner,2,1831,200,TRIAL10,C34,Mumbai,Desktop
+O1082,2024-09-21,Nykaa,Hydra Boost,Serum,1,2136,300,NONE,C51,Bangalore,Mobile
+O1083,2024-09-22,Nykaa,Daily Glow Kit,Kit,1,1806,100,NEW20,C21,Chennai,Mobile
+O1084,2024-09-23,Nykaa,Satin Sunscreen,Serum,1,759,300,NONE,C69,Hyderabad,Desktop
+O1085,2024-09-24,Nykaa,Satin Sunscreen,Sunscreen,3,2154,100,TRIAL10,C63,Chennai,Mobile
+O1086,2024-09-25,Amazon,Glow Toner,Kit,1,1051,200,FESTIVE,C58,Bangalore,Mobile
+O1087,2024-09-26,Website,Hydra Boost,Serum,4,1184,200,FESTIVE,C32,Bangalore,Mobile
+O1088,2024-09-27,Website,Satin Sunscreen,Sunscreen,2,986,300,TRIAL10,C42,Hyderabad,Mobile
+O1089,2024-09-28,Amazon,Plumped Serum,Serum,2,1492,200,TRIAL10,C7,Delhi,Mobile
+O1090,2024-09-29,Nykaa,Glow Toner,Serum,1,2223,0,FESTIVE,C54,Bangalore,Mobile
+O1091,2024-09-30,Amazon,Satin Sunscreen,Toner,2,1618,100,TRIAL10,C12,Pune,Mobile
+O1092,2024-10-01,Nykaa,Daily Glow Kit,Kit,2,977,300,FESTIVE,C30,Pune,Mobile
+O1093,2024-10-02,Amazon,Plumped Serum,Moisturizer,2,1905,100,NONE,C38,Pune,Mobile
+O1094,2024-10-03,Nykaa,Plumped Serum,Kit,2,1747,0,NEW20,C10,Delhi,Mobile
+O1095,2024-10-04,Amazon,Satin Sunscreen,Toner,2,1914,0,TRIAL10,C58,Chennai,Desktop
+O1096,2024-10-05,Amazon,Hydra Boost,Moisturizer,4,1749,200,NEW20,C35,Hyderabad,Mobile
+O1097,2024-10-06,Nykaa,Satin Sunscreen,Serum,3,1137,0,NEW20,C54,Pune,Desktop
+O1098,2024-10-07,Nykaa,Daily Glow Kit,Kit,3,1550,200,TRIAL10,C36,Delhi,Mobile
+O1099,2024-10-08,Amazon,Plumped Serum,Toner,2,1611,300,TRIAL10,C36,Delhi,Mobile
+O1100,2024-10-09,Amazon,Daily Glow Kit,Sunscreen,3,2378,0,NONE,C16,Chennai,Mobile
+O1101,2024-10-10,Amazon,Hydra Boost,Serum,3,1386,300,TRIAL10,C55,Delhi,Desktop
+O1102,2024-10-11,Amazon,Glow Toner,Toner,2,2271,100,TRIAL10,C8,Chennai,Mobile
+O1103,2024-10-12,Amazon,Daily Glow Kit,Moisturizer,4,831,0,FESTIVE,C50,Mumbai,Mobile
+O1104,2024-10-13,Nykaa,Daily Glow Kit,Toner,4,2082,100,NEW20,C21,Delhi,Mobile
+O1105,2024-10-14,Website,Glow Toner,Sunscreen,1,1886,0,FESTIVE,C28,Pune,Mobile
+O1106,2024-10-15,Amazon,Plumped Serum,Toner,3,1737,200,FESTIVE,C24,Delhi,Mobile
+O1107,2024-10-16,Amazon,Glow Toner,Sunscreen,1,1684,0,NONE,C10,Bangalore,Mobile
+O1108,2024-10-17,Amazon,Glow Toner,Kit,2,1277,0,TRIAL10,C27,Hyderabad,Desktop
+O1109,2024-10-18,Website,Daily Glow Kit,Sunscreen,4,1096,200,TRIAL10,C58,Hyderabad,Mobile
+O1110,2024-10-19,Amazon,Daily Glow Kit,Sunscreen,3,2211,100,NONE,C77,Bangalore,Mobile
+O1111,2024-10-20,Amazon,Hydra Boost,Serum,2,1838,100,NONE,C53,Delhi,Mobile
+O1112,2024-10-21,Nykaa,Daily Glow Kit,Toner,2,2023,300,FESTIVE,C27,Bangalore,Desktop
+O1113,2024-10-22,Website,Plumped Serum,Moisturizer,4,2075,0,TRIAL10,C33,Hyderabad,Mobile
+O1114,2024-10-23,Website,Hydra Boost,Moisturizer,4,832,200,FESTIVE,C75,Bangalore,Mobile
+O1115,2024-10-24,Nykaa,Plumped Serum,Sunscreen,3,2203,100,NONE,C76,Delhi,Mobile
+O1116,2024-10-25,Amazon,Glow Toner,Serum,4,1075,300,TRIAL10,C26,Delhi,Mobile
+O1117,2024-10-26,Nykaa,Daily Glow Kit,Serum,1,2276,100,TRIAL10,C23,Hyderabad,Mobile
+O1118,2024-10-27,Nykaa,Plumped Serum,Moisturizer,1,1235,100,NEW20,C49,Mumbai,Mobile
+O1119,2024-10-28,Website,Daily Glow Kit,Toner,2,1305,300,FESTIVE,C32,Mumbai,Desktop
+O1120,2024-10-29,Website,Plumped Serum,Serum,3,2013,100,NEW20,C27,Bangalore,Desktop
+O1121,2024-10-30,Nykaa,Plumped Serum,Toner,2,2402,0,FESTIVE,C39,Hyderabad,Desktop
+O1122,2024-10-31,Nykaa,Satin Sunscreen,Toner,4,2217,100,FESTIVE,C29,Chennai,Mobile
+O1123,2024-11-01,Nykaa,Hydra Boost,Serum,2,2032,300,TRIAL10,C6,Pune,Mobile
+O1124,2024-11-02,Amazon,Satin Sunscreen,Moisturizer,3,2023,100,TRIAL10,C11,Hyderabad,Desktop
+O1125,2024-11-03,Website,Hydra Boost,Sunscreen,1,2116,200,NEW20,C39,Hyderabad,Desktop
+O1126,2024-11-04,Nykaa,Plumped Serum,Toner,4,1873,100,NONE,C72,Chennai,Desktop
+O1127,2024-11-05,Nykaa,Satin Sunscreen,Serum,2,1636,100,NONE,C8,Hyderabad,Desktop
+O1128,2024-11-06,Amazon,Plumped Serum,Sunscreen,4,1187,0,NONE,C50,Hyderabad,Desktop
+O1129,2024-11-07,Nykaa,Glow Toner,Moisturizer,3,1419,200,NEW20,C17,Delhi,Desktop
+O1130,2024-11-08,Amazon,Satin Sunscreen,Sunscreen,4,717,300,NEW20,C35,Hyderabad,Mobile
+O1131,2024-11-09,Amazon,Plumped Serum,Serum,3,1824,0,TRIAL10,C66,Chennai,Mobile
+O1132,2024-11-10,Website,Satin Sunscreen,Kit,3,2341,0,TRIAL10,C37,Bangalore,Mobile
+O1133,2024-11-11,Website,Hydra Boost,Moisturizer,1,2269,100,FESTIVE,C13,Mumbai,Mobile
+O1134,2024-11-12,Nykaa,Plumped Serum,Kit,3,1097,300,FESTIVE,C19,Chennai,Mobile
+O1135,2024-11-13,Nykaa,Plumped Serum,Toner,3,2329,200,FESTIVE,C60,Hyderabad,Mobile
+O1136,2024-11-14,Nykaa,Hydra Boost,Serum,2,2013,300,NONE,C9,Bangalore,Desktop
+O1137,2024-11-15,Nykaa,Daily Glow Kit,Sunscreen,3,1367,0,FESTIVE,C41,Chennai,Mobile
+O1138,2024-11-16,Amazon,Satin Sunscreen,Kit,3,2343,0,NONE,C14,Hyderabad,Desktop
+O1139,2024-11-17,Website,Satin Sunscreen,Serum,3,1866,100,NONE,C1,Mumbai,Mobile
+O1140,2024-11-18,Nykaa,Daily Glow Kit,Toner,2,1415,100,NEW20,C51,Delhi,Mobile
+O1141,2024-11-19,Amazon,Plumped Serum,Sunscreen,3,2108,200,NONE,C17,Hyderabad,Desktop
+O1142,2024-11-20,Website,Satin Sunscreen,Sunscreen,1,2278,0,FESTIVE,C41,Pune,Desktop
+O1143,2024-11-21,Website,Plumped Serum,Serum,2,1982,100,TRIAL10,C50,Mumbai,Mobile
+O1144,2024-11-22,Amazon,Satin Sunscreen,Sunscreen,2,1743,300,TRIAL10,C67,Mumbai,Desktop
+O1145,2024-11-23,Amazon,Glow Toner,Kit,1,1533,300,FESTIVE,C67,Hyderabad,Mobile
+O1146,2024-11-24,Amazon,Hydra Boost,Sunscreen,3,1779,200,TRIAL10,C72,Bangalore,Desktop
+O1147,2024-11-25,Amazon,Hydra Boost,Toner,3,849,100,FESTIVE,C55,Bangalore,Mobile
+O1148,2024-11-26,Nykaa,Daily Glow Kit,Moisturizer,1,1250,200,NONE,C12,Chennai,Mobile
+O1149,2024-11-27,Website,Glow Toner,Sunscreen,3,716,300,NONE,C22,Pune,Desktop
+O1150,2024-11-28,Nykaa,Daily Glow Kit,Toner,3,2339,300,FESTIVE,C15,Hyderabad,Mobile
+O1151,2024-11-29,Website,Hydra Boost,Moisturizer,1,817,300,NONE,C8,Pune,Desktop
+O1152,2024-11-30,Nykaa,Satin Sunscreen,Kit,2,1728,100,TRIAL10,C42,Pune,Desktop
+O1153,2024-12-01,Nykaa,Glow Toner,Moisturizer,3,2413,300,TRIAL10,C39,Mumbai,Mobile
+O1154,2024-12-02,Website,Plumped Serum,Kit,3,1387,300,FESTIVE,C12,Delhi,Mobile
+O1155,2024-12-03,Website,Glow Toner,Moisturizer,2,1443,0,NONE,C73,Pune,Mobile
+O1156,2024-12-04,Amazon,Glow Toner,Serum,2,2000,0,NONE,C78,Chennai,Mobile
+O1157,2024-12-05,Nykaa,Plumped Serum,Moisturizer,3,1930,0,FESTIVE,C44,Pune,Mobile
+O1158,2024-12-06,Website,Daily Glow Kit,Moisturizer,2,855,200,NONE,C10,Mumbai,Desktop
+O1159,2024-12-07,Amazon,Plumped Serum,Toner,2,1398,200,NEW20,C62,Pune,Mobile
+O1160,2024-12-08,Nykaa,Plumped Serum,Toner,3,2142,0,NEW20,C45,Bangalore,Desktop
+O1161,2024-12-09,Website,Glow Toner,Sunscreen,2,2238,200,NEW20,C52,Chennai,Desktop
+O1162,2024-12-10,Website,Hydra Boost,Serum,3,1211,100,FESTIVE,C39,Mumbai,Mobile
+O1163,2024-12-11,Amazon,Daily Glow Kit,Moisturizer,1,2207,200,NEW20,C45,Bangalore,Desktop
+O1164,2024-12-12,Website,Plumped Serum,Sunscreen,1,1047,100,NEW20,C66,Chennai,Mobile
+O1165,2024-12-13,Amazon,Glow Toner,Toner,3,1852,100,FESTIVE,C16,Bangalore,Desktop
+O1166,2024-12-14,Website,Satin Sunscreen,Serum,3,1995,0,NEW20,C74,Bangalore,Mobile
+O1167,2024-12-15,Nykaa,Daily Glow Kit,Serum,1,1661,100,TRIAL10,C49,Pune,Mobile
+O1168,2024-12-16,Nykaa,Plumped Serum,Sunscreen,4,809,200,FESTIVE,C47,Mumbai,Desktop
+O1169,2024-12-17,Nykaa,Satin Sunscreen,Kit,1,2488,0,NONE,C23,Chennai,Mobile
+O1170,2024-12-18,Website,Plumped Serum,Toner,4,1095,300,TRIAL10,C65,Bangalore,Mobile
+O1171,2024-12-19,Amazon,Hydra Boost,Serum,3,827,200,FESTIVE,C38,Chennai,Mobile
+O1172,2024-12-20,Website,Plumped Serum,Serum,1,740,100,NEW20,C6,Delhi,Desktop
+O1173,2024-12-21,Amazon,Daily Glow Kit,Kit,1,1128,300,TRIAL10,C59,Hyderabad,Desktop
+O1174,2024-12-22,Amazon,Daily Glow Kit,Moisturizer,1,820,300,NEW20,C38,Pune,Desktop
+O1175,2024-12-23,Website,Hydra Boost,Sunscreen,1,782,200,NEW20,C67,Chennai,Mobile
+O1176,2024-12-24,Nykaa,Hydra Boost,Serum,2,2294,100,NONE,C24,Bangalore,Desktop
+O1177,2024-12-25,Website,Daily Glow Kit,Sunscreen,1,1644,200,TRIAL10,C28,Delhi,Desktop
+O1178,2024-12-26,Nykaa,Plumped Serum,Sunscreen,4,889,200,NEW20,C57,Bangalore,Desktop
+O1179,2024-12-27,Website,Satin Sunscreen,Kit,3,1124,200,NEW20,C36,Delhi,Desktop
+O1180,2024-12-28,Nykaa,Hydra Boost,Serum,2,1583,100,TRIAL10,C28,Delhi,Desktop
+O1181,2024-12-29,Nykaa,Hydra Boost,Toner,2,1841,300,TRIAL10,C67,Hyderabad,Desktop
+O1182,2024-12-30,Website,Hydra Boost,Toner,2,1547,100,FESTIVE,C4,Delhi,Desktop
+O1183,2024-12-31,Amazon,Daily Glow Kit,Toner,2,1154,0,NONE,C60,Bangalore,Desktop
+O1184,2025-01-01,Website,Hydra Boost,Toner,4,824,0,TRIAL10,C58,Hyderabad,Desktop
+O1185,2025-01-02,Website,Plumped Serum,Sunscreen,3,2209,0,FESTIVE,C63,Delhi,Desktop
+O1186,2025-01-03,Amazon,Satin Sunscreen,Moisturizer,3,1254,100,NONE,C40,Bangalore,Mobile
+O1187,2025-01-04,Website,Glow Toner,Kit,2,1272,300,TRIAL10,C70,Delhi,Desktop
+O1188,2025-01-05,Website,Daily Glow Kit,Sunscreen,2,1344,100,NONE,C62,Hyderabad,Mobile
+O1189,2025-01-06,Amazon,Plumped Serum,Serum,4,2360,200,FESTIVE,C61,Pune,Mobile
+O1190,2025-01-07,Nykaa,Hydra Boost,Toner,4,1869,0,TRIAL10,C2,Chennai,Desktop
+O1191,2025-01-08,Amazon,Hydra Boost,Moisturizer,3,1941,300,FESTIVE,C16,Mumbai,Mobile
+O1192,2025-01-09,Amazon,Hydra Boost,Serum,4,724,200,NEW20,C14,Delhi,Desktop
+O1193,2025-01-10,Website,Daily Glow Kit,Serum,4,1695,100,NONE,C11,Pune,Mobile
+O1194,2025-01-11,Amazon,Hydra Boost,Toner,3,1906,200,NEW20,C72,Mumbai,Mobile
+O1195,2025-01-12,Website,Satin Sunscreen,Sunscreen,1,1626,300,NEW20,C11,Bangalore,Desktop
+O1196,2025-01-13,Amazon,Satin Sunscreen,Sunscreen,4,1956,100,NONE,C39,Delhi,Desktop
+O1197,2025-01-14,Amazon,Glow Toner,Toner,4,1457,200,TRIAL10,C30,Hyderabad,Desktop
+O1198,2025-01-15,Website,Satin Sunscreen,Sunscreen,2,1685,300,NEW20,C71,Bangalore,Desktop
+O1199,2025-01-16,Nykaa,Satin Sunscreen,Sunscreen,3,1473,100,NONE,C67,Bangalore,Desktop

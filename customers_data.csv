@@ -1,0 +1,81 @@
+Customer_ID,First_Purchase_Date,Gender,Age,Total_Orders,Lifetime_Value,Acquisition_Source
+C1,2024-12-22,Male,23,2,1932,Website
+C2,2024-11-20,Male,49,7,8668,Website
+C3,2024-11-10,Male,28,8,14423,Referral
+C4,2024-12-09,Female,37,2,3432,Nykaa
+C5,2024-09-14,Female,45,3,10551,Nykaa
+C6,2024-10-10,Male,47,5,4262,Instagram
+C7,2024-12-06,Female,35,7,13450,Google Ads
+C8,2024-08-07,Female,23,6,4700,Instagram
+C9,2024-11-20,Female,26,5,1067,Nykaa
+C10,2024-11-18,Female,40,4,9296,Nykaa
+C11,2024-12-14,Female,35,4,4437,Website
+C12,2024-12-07,Female,47,8,11950,Nykaa
+C13,2024-12-26,Male,26,2,4998,Website
+C14,2024-12-24,Female,49,7,10458,Referral
+C15,2024-10-28,Male,27,8,1092,Website
+C16,2024-09-14,Female,35,6,4009,Referral
+C17,2024-10-21,Female,36,2,2542,Website
+C18,2024-07-04,Female,47,4,8718,Instagram
+C19,2024-11-15,Female,24,1,10801,Website
+C20,2024-10-09,Male,19,9,4520,Website
+C21,2024-12-07,Male,22,8,3999,Website
+C22,2024-11-17,Female,44,8,8756,Instagram
+C23,2025-01-04,Female,30,9,1321,Instagram
+C24,2024-11-15,Female,23,1,8925,Google Ads
+C25,2025-01-04,Male,27,8,10641,Google Ads
+C26,2024-10-07,Male,41,4,8810,Website
+C27,2024-12-13,Female,44,1,9692,Website
+C28,2024-12-17,Male,28,9,4335,Website
+C29,2024-10-24,Female,46,9,3070,Referral
+C30,2025-01-08,Male,21,3,13991,Referral
+C31,2025-01-06,Female,42,3,1809,Website
+C32,2024-09-03,Female,48,1,1005,Nykaa
+C33,2024-12-13,Female,28,1,6402,Referral
+C34,2024-10-16,Female,44,2,5124,Instagram
+C35,2024-07-05,Female,49,9,14482,Google Ads
+C36,2024-08-18,Male,34,9,11654,Instagram
+C37,2024-12-05,Male,27,7,1894,Google Ads
+C38,2025-01-16,Female,49,6,1694,Nykaa
+C39,2024-10-04,Male,41,5,10298,Referral
+C40,2024-12-30,Male,27,6,13014,Website
+C41,2024-12-16,Male,19,7,8476,Website
+C42,2024-07-16,Male,18,3,2581,Website
+C43,2024-08-17,Female,19,1,9026,Nykaa
+C44,2024-09-26,Female,37,4,10258,Google Ads
+C45,2024-10-27,Female,27,6,10371,Website
+C46,2024-09-10,Male,47,7,3596,Website
+C47,2024-10-03,Female,31,1,5706,Website
+C48,2024-12-31,Female,18,6,14218,Google Ads
+C49,2024-08-21,Male,47,9,9766,Website
+C50,2024-11-25,Female,40,8,11464,Google Ads
+C51,2024-12-30,Female,21,8,1451,Google Ads
+C52,2024-11-06,Female,44,2,14514,Nykaa
+C53,2025-01-14,Female,29,1,5076,Referral
+C54,2024-08-21,Female,46,9,3891,Instagram
+C55,2024-10-31,Male,49,8,10235,Referral
+C56,2024-12-08,Male,31,2,12096,Website
+C57,2024-08-06,Female,35,1,7256,Instagram
+C58,2024-09-18,Female,32,7,2572,Google Ads
+C59,2024-10-04,Female,32,7,8234,Referral
+C60,2024-08-23,Female,46,3,12481,Instagram
+C61,2024-09-01,Female,37,6,10259,Nykaa
+C62,2024-10-01,Male,45,3,2413,Website
+C63,2024-12-13,Female,25,1,12551,Nykaa
+C64,2025-01-12,Female,28,3,6223,Nykaa
+C65,2024-09-27,Male,27,1,11632,Referral
+C66,2024-11-02,Male,45,2,14981,Instagram
+C67,2024-08-21,Female,47,2,8846,Instagram
+C68,2024-08-29,Female,41,7,10862,Website
+C69,2024-10-24,Female,48,7,1781,Google Ads
+C70,2024-11-12,Female,25,4,9704,Google Ads
+C71,2024-07-17,Female,18,7,6987,Google Ads
+C72,2024-10-20,Male,46,6,12755,Instagram
+C73,2024-08-02,Female,34,6,12153,Referral
+C74,2024-12-13,Male,49,9,3790,Website
+C75,2024-12-12,Male,40,7,11958,Google Ads
+C76,2024-08-14,Female,22,1,1667,Website
+C77,2024-12-05,Male,22,4,7119,Nykaa
+C78,2024-10-11,Female,41,1,1900,Google Ads
+C79,2024-11-01,Female,20,8,1744,Instagram
+C80,2024-11-28,Female,28,9,4680,Instagram
